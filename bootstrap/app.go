@@ -5,7 +5,7 @@ import (
 	"go.laravel.com/auth"
 	"go.laravel.com/config"
 	"go.laravel.com/db"
-	"go.laravel.com/db/postgres"
+	"go.laravel.com/db/mysql"
 	"go.laravel.com/inertia"
 	"go.laravel.com/web"
 
