@@ -20,6 +20,7 @@ type User struct {
 	ProviderID      *string          `json:"-"`
 	CreatedAt       time.Time        `json:"created_at"`
 	UpdatedAt       time.Time        `json:"updated_at"`
+	Categories      []Category       `json:"categories,omitzero" model:"has_many"`
 }
 
 func (u User) AuthIdentifier() string {
