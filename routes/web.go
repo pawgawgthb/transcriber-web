@@ -8,6 +8,7 @@ import (
 	"go.laravel.com/routing"
 	"go.laravel.com/web"
 
+	"app/handlers/categories"
 	"app/handlers/pages"
 	"app/handlers/sociallogin"
 	"app/handlers/welcome"
@@ -22,6 +23,9 @@ func Web(route *routing.Router, cfg *config.Config) {
 
 			route.Get("/auth/google/redirect", sociallogin.Redirect)
 			route.Get("/auth/google/callback", sociallogin.Callback)
+
+			route.Get("/categories", categories.Index).Name("categories.index")
+			route.Post("/categories", categories.Store).Name("categories.store")
 		})
 
 	route.Middleware(auth.Authenticate{}).

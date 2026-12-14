@@ -1,4 +1,4 @@
-import { router } from '@inertiajs/react';
+import { Link, router } from '@inertiajs/react';
 
 type Props = {
     user: {
@@ -23,7 +23,9 @@ export default function Dashboard({ user }: Props) {
                     Sign out
                 </button>
             </header>
-
+	    <Link href="/categories" className="inline-block rounded-lg bg-blue-600 px-4 py-2">
+    		Manage categories
+	    </Link>
             <section className="mt-10">
                 <h2 className="text-2xl">
                     Welcome, {user.name}
